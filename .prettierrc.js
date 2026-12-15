@@ -2,18 +2,22 @@
 module.exports = {
   singleQuote: true,
   plugins: [
-    '@trivago/prettier-plugin-sort-imports',
+    '@ianvs/prettier-plugin-sort-imports',
     'prettier-plugin-packagejson',
   ],
   importOrder: [
     '<BUILTIN_MODULES>',
+    '',
     '^react$',
+    '',
     '^react-dom',
+    '',
     '^react-router-dom',
+    '',
     '<THIRD_PARTY_MODULES>',
+    '',
     '^@/',
+    '',
     '^[./]',
   ],
-  importOrderSeparation: true,
-  importOrderSortSpecifiers: true,
 };
